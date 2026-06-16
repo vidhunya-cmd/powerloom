@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Power Loom App</string>
+    <string name="production">Production (Meters)</string>
+    <string name="selling_price">Selling Price per Meter</string>
+    <string name="cost_price">Cost Price per Meter</string>
+    <string name="calculate">Calculate</string>
+
+    <string name="app_logo">Power Loom Logo</string>
+</resources>

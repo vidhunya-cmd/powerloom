@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etProduction"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/production"
+        android:inputType="numberDecimal"
+        android:autofillHints=""/>
+
+    <EditText
+        android:id="@+id/etSellingPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/selling_price"
+        android:inputType="numberDecimal"
+        android:autofillHints=""/>
+
+    <EditText
+        android:id="@+id/etCostPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/cost_price"
+        android:inputType="numberDecimal"
+        android:autofillHints=""/>
+
+    <Button
+        android:id="@+id/btnCalculate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/calculate"/>
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:paddingTop="10dp"/>
+
+</LinearLayout>
